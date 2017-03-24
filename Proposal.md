@@ -49,7 +49,7 @@ This would involve implementing
 
 The IRISPy will be developed as an affiliated package to Sunpy. The IRISRaster class would involve reading data from fits file and storing data in the IRISRaster object in a cubes where there are four dimensions spectral_axis, slit axis, raster_position or time (they are parallel to each other).
 
-The IRISSJIMap will be built upon the mapcubed PR ([#1947](https://github.com/sunpy/sunpy/pull/1947)) of Sunpy. It would require to create a subclass and abstract this subclass, for now Mapcubed PR will be the base class but it may change depending on future discussions. This would enable us to use different analysis tools of sunpy if it already exits or develop our own.
+The IRISSJIMap will be built upon the mapcubed PR ([#1947](https://github.com/sunpy/sunpy/pull/1947)) of Sunpy. It would require to create a subclass and abstract this subclass, for now Mapcubed PR will be the base class but it may change depending on future discussions. This would enable us to use different analysis tools of sunpy if it already exists or develop our own.
 
 Some of the different analysis tools that are going to be implemented are -
 * Visualisation of the current data with movies and images.
