@@ -42,7 +42,7 @@ I use a Linux Ubuntu machine for development now and have been using it for the 
 
 ### 5. Proposal abstract.
 
-IRIS(Interface Region Imaging Spectrograph) main goal is to understand energy transport in the sun's atmosphere. There is two modes in which IRIS operates sit-and-stare at one location, or operate in a scanning mode, where the instrument rasters across the field of view, observing different spatial locations. There is two types of data produced SJI(Slit jaw Imager) and SG(Spectrograph). 
+IRIS(Interface Region Imaging Spectrograph) mission's main goal is to understand energy transport in the sun's atmosphere. There are two modes in which IRIS operates; sit-and-stare at one location, or operate in a scanning mode, where the instrument rasters across the field of view, observing different spatial locations. There are two types of data produced SJI(Slit jaw Imager) and SG(Spectrograph). 
 This would involve implementing 
 * IRISRaster class(to read and anlyse IRIS spectra) and 
 * IRISSJIMap (to read and analyse slit-jaw-images). 
